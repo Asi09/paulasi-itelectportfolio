@@ -49,10 +49,10 @@ export function ContactForm() {
 			<div className="grid lg:grid-cols-2 lg:gap-24 gap-12 items-center">
 				<div className="space-y-6">
 					<h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
-						Let's Work Together
+						Get in Touch
 					</h1>
 					<p className="text-muted-foreground md:text-xl/relaxed">
-						Have a project in mind or just want to chat? Fill out the form or reach out directly. I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
+						Ready to start a project, collaborate, or talk through an idea? Send me a message below or email me directly at paulasi.espinosa09@gmail.com. I&apos;m excited to hear from you.
 					</p>
 
 					<div className="space-y-4 pt-4">
@@ -62,7 +62,25 @@ export function ContactForm() {
 							</div>
 							<div>
 								<p className="font-medium">Email</p>
-								<p className="text-muted-foreground">hello@example.com</p>
+								<p className="text-muted-foreground">paulasi.espinosa09@gmail.com</p>
+							</div>
+						</div>
+						<div className="flex items-center gap-3">
+							<div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary/10 text-primary">
+								<Send className="h-5 w-5" />
+							</div>
+							<div>
+								<p className="font-medium">Phone</p>
+								<p className="text-muted-foreground">+63 961 133 5838</p>
+							</div>
+						</div>
+						<div className="flex items-center gap-3">
+							<div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary/10 text-primary">
+								<span className="text-lg">📍</span>
+							</div>
+							<div>
+								<p className="font-medium">Location</p>
+								<p className="text-muted-foreground">Cordova, Cebu, Philippines</p>
 							</div>
 						</div>
 					</div>
@@ -72,7 +90,7 @@ export function ContactForm() {
 					<CardHeader>
 						<CardTitle>Contact Me</CardTitle>
 						<CardDescription>
-							Fill out the form below to send me a message.
+							Fill out the form below or use my Gmail address to get started.
 						</CardDescription>
 					</CardHeader>
 					<CardContent>
@@ -89,7 +107,7 @@ export function ContactForm() {
 													{...field}
 													id="name"
 													aria-invalid={fieldState.invalid}
-													placeholder="John Doe"
+													placeholder="Your Name"
 													autoComplete="name"
 												/>
 												{fieldState.invalid && (
@@ -109,7 +127,7 @@ export function ContactForm() {
 													id="email"
 													type="email"
 													aria-invalid={fieldState.invalid}
-													placeholder="john@example.com"
+													placeholder="you@example.com"
 													autoComplete="email"
 												/>
 												{fieldState.invalid && (

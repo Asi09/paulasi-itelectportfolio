@@ -1,10 +1,10 @@
 import Link from "next/link";
 
 const quickLinks = [
-  { href: "/", label: "Home" },
-  { href: "/about", label: "About" },
-  { href: "/projects", label: "Projects" },
-  { href: "/blog", label: "Blog" },
+  { href: "/#about", label: "About" },
+  { href: "/#skills", label: "Skills" },
+  { href: "/#projects", label: "Projects" },
+  { href: "/contact", label: "Contact" },
 ] as const;
 
 const blogLinks = [
@@ -14,9 +14,9 @@ const blogLinks = [
 ] as const;
 
 const contactLinks = [
-  { href: "tel:123123", label: "Phone: 123123" },
-  { href: "mailto:test@gmail.com", label: "Email" },
-  { href: "#", label: "Github" },
+  { href: "tel:123123", label: "Phone: +63 961 133 5838" },
+  { href: "mailto:paulasi.espinosa09@gmail.com", label: "Email" },
+  { href: "https://github.com/Asi09", label: "Github" },
 ] as const;
 
 export function Footer() {
@@ -29,7 +29,7 @@ export function Footer() {
             <Link href="/" className="font-semibold text-foreground">
               Portfolio
             </Link>
-            <p className="text-sm text-muted-foreground">Cebu, City</p>
+            <p className="text-sm text-muted-foreground">Cordova, Cebu</p>
           </div>
 
           {/* Quick links */}

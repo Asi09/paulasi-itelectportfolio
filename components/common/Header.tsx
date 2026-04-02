@@ -8,10 +8,9 @@ import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/common/ThemeToggle";
 
 const navLinks = [
-  { href: "/", label: "Home" },
   { href: "/about", label: "About" },
+  { href: "/#skills", label: "Skills" },
   { href: "/projects", label: "Projects" },
-  { href: "/blog", label: "Blog" },
 ] as const;
 
 export function Header() {
@@ -29,7 +28,7 @@ export function Header() {
         <nav className="hidden md:flex items-center gap-2 lg:gap-4">
           <ul className="flex items-center gap-2 lg:gap-4">
             {navLinks.map(({ href, label }) => {
-              const isActive = pathname === href;
+              const isActive = href.startsWith("/#") ? pathname === "/" : pathname === href;
               return (
                 <li key={href}>
                   <Link
@@ -82,7 +81,7 @@ export function Header() {
           <nav className="container mx-auto px-4 py-4">
             <ul className="flex flex-col gap-1">
               {navLinks.map(({ href, label }) => {
-                const isActive = pathname === href;
+                const isActive = href.startsWith("/#") ? pathname === "/" : pathname === href;
                 return (
                   <li key={href}>
                     <Link
